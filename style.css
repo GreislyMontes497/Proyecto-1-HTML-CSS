@@ -44,6 +44,7 @@ header h1 {
 a {
   color: var(--color-morado);
   text-decoration: none;
+  margin-bottom: 10px;
 }
 
 /* Estilos para la lista de enlaces en el encabezado (para que los enlaces esten uno al lado del otro y no debajo de otro) */
@@ -74,8 +75,7 @@ header a {
 
 /* Estilos para el main */
 #about, #hobbies, #mydaytoday, #contact {
-    padding: 35px;
-    margin-bottom: 20px;
+    padding: 25px;
     list-style-type: none;
 
 }
@@ -103,8 +103,8 @@ body {
     display: flex;
     flex-direction: row;      /*pone las imagenes una al lado de la otra */
     align-items: center;      /*las centra verticalmente entre sí */
-    gap:50px;                /* espacio de separación entre ambas */
-    width: 200%;
+    gap:25px;                /* espacio de separación entre ambas */
+    width: 200px;
     max-width: 350px;         /* limita el tamaño para que quepan juntas */
     height: auto;             /* evita que se deformen */
     border-radius: 10px;      /* esquinas redondeadas */
@@ -154,6 +154,7 @@ body {
     width: 100%;
     margin-top: 20px;
     gap: 25px;
+    margin-bottom: 20px;
 }
 
 .imagen-viajes1 {
@@ -186,6 +187,7 @@ h3 {
     align-items: center;              
     width: 100%;
     gap: 25px;
+
 }
 
 .cocina1, .cocina2, .cocina3, .cocina4, .cocina5 {
@@ -215,12 +217,14 @@ h3 {
     width: 200px;
     height: 200px;             
     border-radius: 10px;  
+    margin-bottom: 10px;
 }
 
 .imagen-programar1, .imagen-programar2 {
     width: 200px;
     height: 200px;             
-    border-radius: 10px;      
+    border-radius: 10px;     
+    margin-bottom: 10px; 
 }
 
 .lista-enlaces {
@@ -259,22 +263,26 @@ h3 {
     align-items: center;          
     width: 100%;
     margin-top: 10px;
+    gap: 15px;
 }
 
 .rutina1 {
     width: 200px;
     height: 190px;             
     border-radius: 10px;  
+    gap: 15px;
 }
 
 .rutina2, .rutina3, .rutina4, .rutina5 {
     width: 200px;
     height: 190px;             
-    border-radius: 10px;      
+    border-radius: 10px;    
+    gap:15px;   
 }
 
 .contact-form {
-    display: flex;
+    flex-direction: column;
+    gap: 15px;
 }
 
 footer p, footer a {
